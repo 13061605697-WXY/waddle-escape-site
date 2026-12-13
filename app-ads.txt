@@ -1,2 +1,1 @@
-# Waddle Escape (WXY Studio) — Authorized Digital Sellers (app-ads.txt)
-# AdMob publisher entry will be appended here once live AdMob Publisher ID is issued.
+google.com, pub-3200493627429120, DIRECT, f08c47fec0942fa0
